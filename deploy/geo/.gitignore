@@ -1,0 +1,6 @@
+cn.txt
+cn.candidate
+*.log
+__pycache__/
+!test.py
+!test.sh

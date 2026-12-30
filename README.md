@@ -1,5 +1,11 @@
 # RustDesk Server Program
 
+> **xcstatus 维护分支 · hbbs-cn-relay**
+>
+> [中继自动选路、构建和部署](deploy/geo/README.md) · [选路源码](src/geo.rs) · [hbbs 集成](src/rendezvous_server.rs)
+>
+> 本分支基于上游 PR #734 的固定版本。未设置 `CN_RELAY` 时沿用原始分配逻辑。下方上游发行包不包含本次定制。
+
 [![build](https://github.com/rustdesk/rustdesk-server/actions/workflows/build.yaml/badge.svg)](https://github.com/rustdesk/rustdesk-server/actions/workflows/build.yaml)
 
 [**Download**](https://github.com/rustdesk/rustdesk-server/releases)
